@@ -1,0 +1,1 @@
+Use [IState](https://github.com/landrisek/go-masala/blob/master/State.go) interface and *masala.Server (SetState) method to defined your own state used in (react)(https://github.com/landrisek/npm-masala/blob/master/controllers/Controller.jsx#L8) 
