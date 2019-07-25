@@ -1,0 +1,1 @@
+Channel type of masala package is intended for synchronized distribution of IMessage interface.
