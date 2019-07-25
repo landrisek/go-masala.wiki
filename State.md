@@ -1,0 +1,1 @@
+IState interface is intended for passing data from javascript EventSource. You can find example of embeding [here](https://github.com/landrisek/go-masala/blob/master/examples/State.go).
