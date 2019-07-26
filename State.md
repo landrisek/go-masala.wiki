@@ -3,10 +3,10 @@ If you are using state together with [SqlBuilder](https://github.com/landrisek/g
 **Will not work as criteria**<br>
 var state masala.State<br>
 json.Unmarshal([]byte(parameters["masala"][0]), &state)<br>
-state.Where["myColumn"] = myValue<br>
+state.Where["**myColumn**"] = myValue<br>
 message.builder.Table("myTable").Select("myOtherColumn").Rows(myLimit, &state)<br>
 **Will not work as criteria**<br>
 var state masala.State<br>
 json.Unmarshal([]byte(parameters["masala"][0]), &state)<br>
-state.Where["myColumn"] = myValue<br>
+state.Where["**myColumn**"] = myValue<br>
 message.builder.Table("myTable").Select("myOtherColumn, **myColumn**").Rows(myLimit, &state)<br>
