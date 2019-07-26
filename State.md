@@ -1,1 +1,2 @@
 IState interface is intended for passing data from javascript EventSource. You can find example of embeding [here](https://github.com/landrisek/go-masala/blob/master/examples/State.go).
+If you are using state together with [SqlBuilder](https://github.com/landrisek/go-masala/blob/master/SqlBuilder.go) methods Rows or Paginator, you can change where criteria in sql query by mutating Where property of IState interface. 
