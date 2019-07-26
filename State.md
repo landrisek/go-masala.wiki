@@ -10,3 +10,4 @@ var state masala.State<br>
 json.Unmarshal([]byte(parameters["masala"][0]), &state)<br>
 state.Where["**myColumn =**"] = myValue<br>
 message.builder.Table("myTable").Select("myOtherColumn, **myColumn**").Rows(myLimit, &state)<br>
+Also note that compare operator is passed as key with column.
